@@ -1,0 +1,93 @@
+.hotel-footer {
+  background-color: #0f1d2e;
+  color: #e0e7ff;
+  padding: 50px 0 20px;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px 30px;
+}
+
+.footer-col h3 {
+  color: #c9d8ff;
+  font-size: 1.5rem;
+  margin-bottom: 18px;
+  font-weight: 600;
+}
+
+.footer-col h4 {
+  color: white;
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.footer-col p {
+  margin: 8px 0;
+  line-height: 1.6;
+  opacity: 0.9;
+  font-size: 0.95rem;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  margin: 10px 0;
+}
+
+.footer-col a {
+  color: #b0c4ff;
+  text-decoration: none;
+  transition: color 0.25s;
+  font-size: 0.96rem;
+}
+
+.footer-col a:hover {
+  color: #ffffff;
+}
+
+.social-icons {
+  margin-top: 20px;
+  display: flex;
+  gap: 16px;
+}
+
+.social-link {
+  width: 36px;
+  height: 36px;
+  background-color: rgba(255,255,255,0.08);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #b0c4ff;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: all 0.25s;
+}
+
+.social-link:hover {
+  background-color: #2a4066;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.footer-bottom {
+  margin-top: 45px;
+  padding-top: 25px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  text-align: center;
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+

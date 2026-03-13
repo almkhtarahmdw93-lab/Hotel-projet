@@ -1,0 +1,121 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+
+.main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(4, 2, 4);
+    color: white;
+    padding: 10px 50px;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+.logo img {
+    width: 4rem;
+    border-radius: 50%;
+    box-shadow: 0 0 5px #fff;
+}
+
+.photo {
+    text-align: center;
+    background-image: url('https://i.pinimg.com/736x/e6/30/db/e630db9e931df9ea09a6090cf5dbfa89.jpg'); 
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 20px;
+
+}
+
+.photo h3 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.photo p {
+    color: white;
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+
+.cart {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px;
+    margin: 20px auto;
+    box-shadow: 2px 3px 5px #d0bc9f;
+    width: 80%;
+    transition: 0.3s;
+    flex-wrap: wrap;
+}
+
+.cart:hover {
+    background-color: #efb05e;
+    color: white;
+}
+
+.cart1, .cart2, .cart3, .cart4 {
+    flex: 1;
+    margin: 5px;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    background-color: #e0e0e0;
+    transition: 0.3s;
+}
+
+.cart1:hover, .cart2:hover, .cart3:hover {
+    background-color: #d9a441;
+    color: white;
+}
+
+/* Cart4 spécial */
+.cart4 {
+    background-color: rgb(27 11 22);
+    color: white;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cart4:hover {
+    background-color: #5d3c18;
+}
+
+
+
+button{
+    padding: 8px;
+    background-color: blue;
+    border: none;
+    color: white;
+    border-radius: 4px;
+}
